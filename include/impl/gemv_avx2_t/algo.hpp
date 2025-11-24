@@ -1,0 +1,10 @@
+#pragma once
+
+#include "common.hpp"
+#include "data.hpp"
+
+namespace gemv_avx2_t {
+
+void run(data::data_t *data);
+
+}  // namespace gemv_avx2_t

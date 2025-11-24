@@ -1,0 +1,10 @@
+* Description
+This is a python implementation for Fast Texture synthesis using Tree-structured Vector Quantization found here: https://dl.acm.org/doi/pdf/10.1145/344779.345009
+- It only handles input images that have dimensions of the form $2^Lm$ where $L$ the levels of the pyramid used and m any integer.
+- It only handles grayscale images but the project should be about colored images.
+- It *hasn't* been thoroughly tested.
+
+* Dependencies
+- numpy
+- matplotlib
+- tqdm

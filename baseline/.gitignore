@@ -1,0 +1,8 @@
+.venv/
+output.jpg
+*.mp4
+cache
+texts
+Tex
+videos
+images
